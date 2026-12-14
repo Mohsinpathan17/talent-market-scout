@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: talent-market-scout
+    runtime: python
+    plan: free
+    buildCommand: python -m pip install -r requirements.txt "gunicorn>=23,<27"
+    # One process keeps a paused LangGraph thread available for its next request.
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 180 app:app
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.11"
+      - key: LLM_PROVIDER
+        value: openai
+      - key: LLM_MODEL
+        value: openai/gpt-oss-20b
+      - key: OPENAI_API_BASE
+        value: https://api.groq.com/openai/v1
+      - key: DEFAULT_COUNTRY
+        value: in
+      - key: TARGET_POSTINGS
+        value: "30"
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: ADZUNA_APP_ID
+        sync: false
+      - key: ADZUNA_APP_KEY
+        sync: false
