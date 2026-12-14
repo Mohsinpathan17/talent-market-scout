@@ -1,0 +1,48 @@
+{
+  "summary": "The Data Analyst market in Bangalore is moderately competitive, with 49 job postings in the last 30 days indicating steady demand. Pay disclosures are sparse, so salary expectations should be treated as indicative rather than definitive. Employers are actively seeking candidates with SQL and data‑visualisation skills, but the talent pool remains broad.",
+  "insights": [
+    {
+      "finding": "Strong demand for Data Analyst roles in Bangalore",
+      "confidence": "High",
+      "confidence_reason": "Consistent demand across 49 postings",
+      "postings_count": 49
+    },
+    {
+      "finding": "Limited pay disclosure data",
+      "confidence": "Low",
+      "confidence_reason": "Only 4 out of 49 postings include salary information",
+      "postings_count": 4
+    },
+    {
+      "finding": "SQL is the most frequently requested skill",
+      "confidence": "Low",
+      "confidence_reason": "Appears in 4 out of 49 postings",
+      "postings_count": 4
+    },
+    {
+      "finding": "Top employer Eurofins GSC IT DC leads with 3 postings",
+      "confidence": "Medium",
+      "confidence_reason": "3 postings out of 49 indicate focused demand",
+      "postings_count": 3
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": "₹1,237,500 - ₹1,687,500",
+    "lead_skills": [
+      "SQL",
+      "Power BI",
+      "Python",
+      "Spark",
+      "Azure"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "49 postings in 30 days indicate strong demand and competition among employers",
+  "run_notes": [
+    "Parsed request: role='Data Analyst', location='Bangalore'",
+    "Search plan: titles=['Data Analyst', 'Business Analyst', 'Data Analyst (Analytics)', 'Data Analyst (Data Science)', 'Data Analyst (Business Intelligence)'], window=30 days",
+    "Fetch round 1: 1 search(es), 50 raw results, 49 unique after dedupe",
+    "Analysed 49 unique postings in 1 batch(es)"
+  ]
+}

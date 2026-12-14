@@ -1,0 +1,53 @@
+{
+  "summary": "The Engineer market in India shows a moderate level of activity with 39 postings over the past 30 days. Demand is spread across several employers, but pay disclosures are limited, making it difficult to gauge compensation accurately. Overall, the market appears competitive, with employers actively seeking talent but pay data remaining sparse.",
+  "insights": [
+    {
+      "finding": "Total Engineer postings in India over the last 30 days",
+      "confidence": "High",
+      "confidence_reason": "Consistent count across all postings",
+      "postings_count": 39
+    },
+    {
+      "finding": "Top employers posting Engineer roles",
+      "confidence": "High",
+      "confidence_reason": "Multiple employers each with 3 postings",
+      "postings_count": 3
+    },
+    {
+      "finding": "MongoDB, Java, Django, and Python appear in 2 postings each",
+      "confidence": "Low",
+      "confidence_reason": "Limited sample size",
+      "postings_count": 2
+    },
+    {
+      "finding": "React, Docker, Node.js, AWS, and REST APIs appear in 1 posting each",
+      "confidence": "Low",
+      "confidence_reason": "Single posting evidence",
+      "postings_count": 1
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": "₹1,299,999 - ₹1,499,997",
+    "lead_skills": [
+      "MongoDB",
+      "Java",
+      "Django",
+      "Python",
+      "React",
+      "Docker"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "39 postings in 30 days indicate strong demand",
+  "run_notes": [
+    "Parsed request: role='Engineer', location='India'",
+    "Asked 3 clarifying question(s)",
+    "User answered: Software Engineer, mid-level with 3-5 years of experience, hybrid work mode, based in Pune, Maharashtra, India.",
+    "Search plan: titles=['Software Engineer', 'Software Developer', 'Software Engineer Pune', 'Software Engineer Hybrid', 'Developer'], window=30 days",
+    "Fetch round 1: 1 search(es), 50 raw results, 39 unique after dedupe",
+    "Analysed 39 unique postings in 1 batch(es)",
+    "Pay disclosure is low (only 2 of 39 postings disclose salary).",
+    "The 30‑day window is short, so trends may shift quickly."
+  ]
+}
